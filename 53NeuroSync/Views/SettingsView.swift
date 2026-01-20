@@ -28,7 +28,7 @@ struct SettingsView: View {
                         title: "Privacy Policy",
                         color: Color.nsNebula
                     ) {
-                        openURL("https://example.com/privacy-policy")
+                        openURL("https://www.termsfeed.com/live/3ce908b6-b512-408d-b5e7-6eea66c72a48")
                     }
                     
                     SettingsRow(
@@ -36,7 +36,7 @@ struct SettingsView: View {
                         title: "Terms of Service",
                         color: Color.nsNebula
                     ) {
-                        openURL("https://example.com/terms-of-service")
+                        openURL("https://www.termsfeed.com/live/657612a0-0b97-49bc-80f6-1056027453fb")
                     }
                 }
             }
